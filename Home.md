@@ -32,5 +32,5 @@ PyRat is a two-player maze game where players compete to collect cheese while na
 - [PettingZoo](https://pettingzoo.farama.org/) Parallel API implementation. Ready for multi-agent learning experiments
 
 # Getting Started
-Check out our [installation guide](https://github.com/mintiti/pyrat-rust/wiki/installation.md) to begin using the engine in your projects.
+Check out our [installation guide](https://github.com/mintiti/pyrat-rust/wiki/Installation-guide) to begin using the engine in your projects.
 (UNDER CONSTRUCTION).
