@@ -1,5 +1,5 @@
 :construction: UNDER CONSTRUCTION :construction:   
-This wiki is not 100% tested. If you find a bug, please file an issue ! Thanks :)
+This wiki is not 100% tested. If you find a bug, please [file an issue](https://github.com/mintiti/pyrat-rust/issues) ! Thanks :)
 
 # Installation Guide
 
